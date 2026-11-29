@@ -340,7 +340,7 @@ static FUSION_INLINE FusionVector HalfGravity(const FusionAhrs *const ahrs) {
         }
     }
 #undef Q
-    return FUSION_VECTOR_ZERO; // avoid compiler warning
+    return FUSION_VECTOR_ZERO; // unreachable code: -Werror=switch
 }
 
 /**
@@ -384,7 +384,7 @@ static FUSION_INLINE FusionVector HalfWest(const FusionAhrs *const ahrs) {
         }
     }
 #undef Q
-    return FUSION_VECTOR_ZERO; // avoid compiler warning
+    return FUSION_VECTOR_ZERO; // unreachable code: -Werror=switch
 }
 
 /**
