@@ -36,9 +36,7 @@ static PyObject *ahrs_settings_new(PyTypeObject *subtype, PyObject *args, PyObje
         return NULL;
     }
 
-    FusionConvention convention;
-
-    if (convention_from(&convention, convention_int) != 0) {
+    if (convention_from(&settings.convention, convention_int) != 0) {
         return NULL;
     }
 
