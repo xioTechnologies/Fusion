@@ -11,6 +11,7 @@ authors = [{ name = "x-io Technologies Limited", email = "info@x-io.co.uk" }]
 license = "MIT"
 license-files = ["LICENSE.md"]
 requires-python = ">=3.11"
+dependencies = ["numpy"]
 classifiers = [
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
@@ -22,4 +23,5 @@ classifiers = [
 Repository = "https://github.com/xioTechnologies/Fusion"
 
 [tool.setuptools]
-py-modules = [] # fix cibuildwheel error: "Multiple top-level packages discovered in a flat-layout"
+packages = ["imufusion-stubs"]
+package-dir = { "imufusion-stubs" = "Python/imufusion-stubs" }
