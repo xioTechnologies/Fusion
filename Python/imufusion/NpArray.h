@@ -1,8 +1,8 @@
 #ifndef NP_ARRAY_H
 #define NP_ARRAY_H
 
-#include <numpy/arrayobject.h>
 #include <Python.h>
+#include <numpy/arrayobject.h>
 #include <string.h>
 
 static int np_array_1x3_to(float *const c_array, PyObject *object) {

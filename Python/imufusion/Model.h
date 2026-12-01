@@ -1,9 +1,9 @@
 #ifndef MODEL_H
 #define MODEL_H
 
+#include <Python.h>
 #include "../../Fusion/Fusion.h"
 #include "NpArray.h"
-#include <Python.h>
 
 static PyObject *model_inertial(PyObject *self, PyObject *args, PyObject *kwds) {
     PyObject *uncalibrated_object = NULL;

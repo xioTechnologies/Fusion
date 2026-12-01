@@ -1,3 +1,4 @@
+#include <Python.h>
 #include "Ahrs.h"
 #include "AhrsFlags.h"
 #include "AhrsInternalStates.h"
@@ -8,7 +9,6 @@
 #include "Convention.h"
 #include "Convert.h"
 #include "Model.h"
-#include <Python.h>
 #include "Remap.h"
 
 static struct PyModuleDef config = {

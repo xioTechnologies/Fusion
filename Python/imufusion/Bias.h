@@ -1,10 +1,10 @@
 #ifndef BIAS_H
 #define BIAS_H
 
+#include <Python.h>
 #include "../../Fusion/Fusion.h"
 #include "BiasSettings.h"
 #include "NpArray.h"
-#include <Python.h>
 
 typedef struct {
     PyObject_HEAD

@@ -1,8 +1,8 @@
 #ifndef AHRS_FLAGS_H
 #define AHRS_FLAGS_H
 
-#include "../../Fusion/Fusion.h"
 #include <Python.h>
+#include "../../Fusion/Fusion.h"
 
 typedef struct {
     PyObject_HEAD

@@ -1,9 +1,9 @@
 #ifndef REMAP_H
 #define REMAP_H
 
+#include <Python.h>
 #include "../../Fusion/Fusion.h"
 #include "NpArray.h"
-#include <Python.h>
 
 static int remap_alignment_from(FusionRemapAlignment *const alignment, const int alignment_int) {
     switch (alignment_int) {

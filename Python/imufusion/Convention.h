@@ -1,8 +1,8 @@
 #ifndef CONVENTION_H
 #define CONVENTION_H
 
-#include "../../Fusion/Fusion.h"
 #include <Python.h>
+#include "../../Fusion/Fusion.h"
 
 static int convention_from(FusionConvention *const convention, const int convention_int) {
     switch (convention_int) {

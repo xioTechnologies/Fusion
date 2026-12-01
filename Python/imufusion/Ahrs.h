@@ -1,12 +1,12 @@
 #ifndef AHRS_H
 #define AHRS_H
 
+#include <Python.h>
 #include "../../Fusion/Fusion.h"
 #include "AhrsFlags.h"
 #include "AhrsInternalStates.h"
 #include "AhrsSettings.h"
 #include "NpArray.h"
-#include <Python.h>
 
 typedef struct {
     PyObject_HEAD

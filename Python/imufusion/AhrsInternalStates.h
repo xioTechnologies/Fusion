@@ -1,8 +1,8 @@
 #ifndef AHRS_INTERNAL_STATES_H
 #define AHRS_INTERNAL_STATES_H
 
-#include "../../Fusion/Fusion.h"
 #include <Python.h>
+#include "../../Fusion/Fusion.h"
 
 typedef struct {
     PyObject_HEAD
