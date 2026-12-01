@@ -38,6 +38,7 @@ jobs:
           - [ ubuntu-latest, manylinux_aarch64 ]
           - [ ubuntu-latest, manylinux_x86_64 ]
           - [ windows-latest, win_amd64 ]
+          - [ windows-latest, win_arm64 ]
 
         python-version: [ "cp311-", "cp312-", "cp313-", "cp314-", "cp315-" ]
 
@@ -76,6 +77,7 @@ jobs:
             python test_convert.py &&
             python test_model.py &&
             python test_remap.py
+          CIBW_TEST_SKIP: "*-win_arm64" # silence warning
 
       - uses: actions/upload-artifact@v7
         with:
