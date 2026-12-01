@@ -24,7 +24,7 @@ jobs:
           mkdir cmake-build-release
           cd cmake-build-release
           cmake .. -DCMAKE_BUILD_TYPE=Release
-          cmake --build .
+          cmake --build . --config Release
 
   build_wheels:
     runs-on: ${{ matrix.target[0] }}
@@ -76,7 +76,6 @@ jobs:
             python test_convert.py &&
             python test_model.py &&
             python test_remap.py
-          CIBW_TEST_SKIP: "*-macosx_arm64" # fix CI warning
 
       - uses: actions/upload-artifact@v7
         with:
@@ -92,10 +91,10 @@ jobs:
       - name: Install Python dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install numpy
+          python -m pip install build
 
       - name: Build sdist
-        run: python setup.py sdist
+        run: python -m build --sdist
 
       - uses: actions/upload-artifact@v7
         with:
