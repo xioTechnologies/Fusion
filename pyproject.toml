@@ -10,13 +10,13 @@ readme = { text = "See [github](https://github.com/xioTechnologies/Fusion) for d
 authors = [{ name = "x-io Technologies Limited", email = "info@x-io.co.uk" }]
 license = "MIT"
 license-files = ["LICENSE.md"]
+requires-python = ">=3.11"
 classifiers = [
-    "Programming Language :: Python :: 3.9",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
-    "Programming Language :: Python :: 3.14"]  # versions shown by pyversions badge in README
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15"]  # versions shown by pyversions badge in README
 
 [project.urls]
 Repository = "https://github.com/xioTechnologies/Fusion"
