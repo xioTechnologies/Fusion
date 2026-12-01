@@ -1,9 +1,9 @@
 #ifndef CONVERT_H
 #define CONVERT_H
 
+#include <Python.h>
 #include "../../Fusion/Fusion.h"
 #include "NpArray.h"
-#include <Python.h>
 
 static PyObject *quaternion_to_matrix(PyObject *null, PyObject *arg) {
     FusionQuaternion quaternion;

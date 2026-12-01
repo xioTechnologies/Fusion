@@ -1,9 +1,9 @@
 #ifndef AHRS_SETTINGS_H
 #define AHRS_SETTINGS_H
 
+#include <Python.h>
 #include "../../Fusion/Fusion.h"
 #include "Convention.h"
-#include <Python.h>
 
 typedef struct {
     PyObject_HEAD

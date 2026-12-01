@@ -1,10 +1,10 @@
 #ifndef COMPASS_H
 #define COMPASS_H
 
+#include <Python.h>
 #include "../../Fusion/Fusion.h"
 #include "Convention.h"
 #include "NpArray.h"
-#include <Python.h>
 
 static PyObject *compass(PyObject *self, PyObject *args) {
     PyObject *accelerometer_object;

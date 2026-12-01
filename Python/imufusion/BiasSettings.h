@@ -1,8 +1,8 @@
 #ifndef BIAS_SETTINGS_H
 #define BIAS_SETTINGS_H
 
-#include "../../Fusion/Fusion.h"
 #include <Python.h>
+#include "../../Fusion/Fusion.h"
 
 typedef struct {
     PyObject_HEAD
